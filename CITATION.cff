@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "SilkVin — Chery group auto parts wholesale price list"
+authors:
+  - name: "SilkVin"
+date-released: 2026-12-12
+url: "https://silkvin.com/price-list/"
+license: CC-BY-4.0
+keywords: [Chery, Chery parts, auto parts, wholesale prices, OE numbers]

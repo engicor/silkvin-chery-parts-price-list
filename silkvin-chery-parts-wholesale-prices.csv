@@ -1,0 +1,132 @@
+brand_group,family_code,part,vehicles,oe_reference,unit_of_sale,price_prime_usd,price_value_usd,min_order_per_line,list_date
+Chery group,SV-CH-01,Front brake pads,Tiggo 4 Pro; 7 Pro; 8 Pro; Omoda C5; Arrizo 5; Jetour T2,J60-6GN3501080,axle set,40.75,9.17,10,2026-12-02
+Chery group,SV-CH-01,Front brake pads,Tiggo 4 Pro; 7 Pro; 8 Pro; Omoda C5; Arrizo 5; Jetour T2,T15-6GN3501080,axle set,40.75,10.19,10,2026-12-02
+Chery group,SV-CH-01,Front brake pads,Tiggo 4 Pro; 7 Pro; 8 Pro; Omoda C5; Arrizo 5; Jetour T2,T1E-3501080,axle set,68.25,10.19,10,2026-12-02
+Chery group,SV-CH-01,Front brake pads,Tiggo 4 Pro; 7 Pro; 8 Pro; Omoda C5; Arrizo 5; Jetour T2,F26-3501080 (Jetour T2),axle set,68.25,22.42,10,2026-12-02
+Chery group,SV-CH-02,Rear brake pads,Jetour T2; Traveller; Tiggo 7 Pro; 8 Pro,F26-3502080LB (Jetour Traveller / Shanhai T1·T2),axle set,68.25,22.42,10,2026-12-02
+Chery group,SV-CH-02,Rear brake pads,Jetour T2; Traveller; Tiggo 7 Pro; 8 Pro,F26-3502080 (Jetour Traveller / Shanhai T1·T2),axle set,63.16,20.38,10,2026-12-02
+Chery group,SV-CH-02,Rear brake pads,Jetour T2; Traveller; Tiggo 7 Pro; 8 Pro,T1E-3502080 (Tiggo 7 Pro),axle set,49.92,17.32,10,2026-12-02
+Chery group,SV-CH-02,Rear brake pads,Jetour T2; Traveller; Tiggo 7 Pro; 8 Pro,T1C-3502080 (Tiggo 8 Pro),axle set,47.88,,10,2026-12-02
+Chery group,SV-CH-03,Front brake discs (vented),Tiggo 7 Pro; 8 Pro; 4 Pro; Jetour X70,204000453AA (front),pair,114.09,52.98,10,2026-12-02
+Chery group,SV-CH-03,Front brake discs (vented),Tiggo 7 Pro; 8 Pro; 4 Pro; Jetour X70,T15-3501075 (front),pair,95.76,34.64,10,2026-12-02
+Chery group,SV-CH-03R,Rear brake discs,Tiggo 7 Pro; 8 Pro; 4 Pro; Jetour X70,T15-3502075EP (rear disc),pair,67.24,34.64,10,2026-12-02
+Chery group,SV-CH-03R,Rear brake discs,Tiggo 7 Pro; 8 Pro; 4 Pro; Jetour X70,F01-3502075 (rear disc),pair,67.24,34.64,10,2026-12-02
+Chery group,SV-CH-04,Oil filter,Tiggo 4 Pro; Tiggo 7 Pro; Tiggo 8 Pro; Omoda C5; Jetour X70 / T2,480-1012010 (1.5L 4G15),piece,4.28,1.63,10,2026-12-02
+Chery group,SV-CH-04,Oil filter,Tiggo 4 Pro; Tiggo 7 Pro; Tiggo 8 Pro; Omoda C5; Jetour X70 / T2,F4J16-1012030 (1.6T 4J16),piece,6.52,3.67,10,2026-12-02
+Chery group,SV-CH-04,Oil filter,Tiggo 4 Pro; Tiggo 7 Pro; Tiggo 8 Pro; Omoda C5; Jetour X70 / T2,F4J20-1012010 (2.0T 4J20),piece,6.32,2.45,10,2026-12-02
+Chery group,SV-CH-05,Air filter,Tiggo 4 Pro; Tiggo 7 Pro; Tiggo 8 Pro; Omoda C5; Jetour X70 / T2,T15-1109111,piece,8.56,3.26,10,2026-12-02
+Chery group,SV-CH-05,Air filter,Tiggo 4 Pro; Tiggo 7 Pro; Tiggo 8 Pro; Omoda C5; Jetour X70 / T2,151000079AA (1.6T common on Tiggo 7/8 Pro),piece,8.77,4.08,10,2026-12-02
+Chery group,SV-CH-06,Cabin filter (A/C),Tiggo 4 Pro; Tiggo 7 Pro; Tiggo 8 Pro; Omoda C5; Jetour X70 / T2,T15-8107011,piece,14.88,3.67,10,2026-12-02
+Chery group,SV-CH-06,Cabin filter (A/C),Tiggo 4 Pro; Tiggo 7 Pro; Tiggo 8 Pro; Omoda C5; Jetour X70 / T2,T21-8107011,piece,7.14,3.67,10,2026-12-02
+Chery group,SV-CH-06,Cabin filter (A/C),Tiggo 4 Pro; Tiggo 7 Pro; Tiggo 8 Pro; Omoda C5; Jetour X70 / T2,301001157AA,piece,15.28,3.88,10,2026-12-02
+Chery group,SV-CH-07,Fuel filter,Tiggo 4 Pro; Tiggo 7 Pro; Tiggo 8 Pro; Omoda C5; Jetour X70 / T2,S11-1117110,piece,3.67,2.45,10,2026-12-02
+Chery group,SV-CH-07,Fuel filter,Tiggo 4 Pro; Tiggo 7 Pro; Tiggo 8 Pro; Omoda C5; Jetour X70 / T2,T11-1117110,piece,3.67,2.45,10,2026-12-02
+Chery group,SV-CH-08,Spark plugs,Tiggo 4 Pro; Tiggo 7 Pro; Tiggo 8 Pro; Omoda C5; Jetour X70 / T2,F4J16-3707010 (1.6T 4J16),set4,26.08,20.38,10,2026-12-02
+Chery group,SV-CH-09,Ignition coil,Tiggo 4 Pro; Tiggo 7 Pro; Tiggo 8 Pro; Omoda C5; Jetour X70 / T2,F4J16-3705110AB,piece,29.55,11.21,10,2026-12-02
+Chery group,SV-CH-10,Front shock absorber (L/R),Tiggo 7 Pro; 8 Pro; 4 Pro; Tiggo 2 / 3x,202000359AA,piece,65.20,27.51,10,2026-12-02
+Chery group,SV-CH-10,Front shock absorber (L/R),Tiggo 7 Pro; 8 Pro; 4 Pro; Tiggo 2 / 3x,202000360AA,piece,65.20,27.51,10,2026-12-02
+Chery group,SV-CH-10,Front shock absorber (L/R),Tiggo 7 Pro; 8 Pro; 4 Pro; Tiggo 2 / 3x,202000261AA,piece,63.16,25.47,10,2026-12-02
+Chery group,SV-CH-10,Front shock absorber (L/R),Tiggo 7 Pro; 8 Pro; 4 Pro; Tiggo 2 / 3x,202000262AA,piece,63.16,25.47,10,2026-12-02
+Chery group,SV-CH-10,Front shock absorber (L/R),Tiggo 7 Pro; 8 Pro; 4 Pro; Tiggo 2 / 3x,202000330AA,piece,70.29,31.58,10,2026-12-02
+Chery group,SV-CH-11,"Lower control arm, ball joint, stabilizer link",Tiggo 4; 7 Pro; 8 Pro,202000470AA,piece,58.07,17.32,10,2026-12-02
+Chery group,SV-CH-11,"Lower control arm, ball joint, stabilizer link",Tiggo 4; 7 Pro; 8 Pro,202000496AB,piece,58.07,17.32,10,2026-12-02
+Chery group,SV-CH-11,"Lower control arm, ball joint, stabilizer link",Tiggo 4; 7 Pro; 8 Pro,T11-2906030,piece,11.21,4.08,10,2026-12-02
+Chery group,SV-CH-11,"Lower control arm, ball joint, stabilizer link",Tiggo 4; 7 Pro; 8 Pro,202001932AA,piece,11.21,4.08,10,2026-12-02
+Chery group,SV-CH-11,"Lower control arm, ball joint, stabilizer link",Tiggo 4; 7 Pro; 8 Pro,202000469AA,piece,13.65,5.10,10,2026-12-02
+Chery group,SV-CH-11,"Lower control arm, ball joint, stabilizer link",Tiggo 4; 7 Pro; 8 Pro,201000218AA,piece,17.32,9.17,10,2026-12-02
+Chery group,SV-CH-12,Front wheel hub bearing,Tiggo 4 / 4 Pro; Tiggo 7,T11-3001030,piece,18.34,8.15,10,2026-12-02
+Chery group,SV-CH-12,Front wheel hub bearing,Tiggo 4 / 4 Pro; Tiggo 7,204000065AA,piece,40.34,27.51,10,2026-12-02
+Chery group,SV-CH-12,Front wheel hub bearing,Tiggo 4 / 4 Pro; Tiggo 7,204000480AA,piece,70.29,31.58,10,2026-12-02
+Chery group,SV-CH-13,Water pump + thermostat,Tiggo 2 / 3x / 4; Arrizo 5; Tiggo 7 Pro,F4J16-1118071AC,piece,84.55,19.36,10,2026-12-02
+Chery group,SV-CH-13,Water pump + thermostat,Tiggo 2 / 3x / 4; Arrizo 5; Tiggo 7 Pro,D4G15B-1307010,piece,45.84,14.27,10,2026-12-02
+Chery group,SV-CH-13,Water pump + thermostat,Tiggo 2 / 3x / 4; Arrizo 5; Tiggo 7 Pro,477F-1307010,piece,35.66,15.28,10,2026-12-02
+Chery group,SV-CH-14,Timing kit (belt or chain),Tiggo 4 Pro; Tiggo 7 Pro; Tiggo 8 Pro; Omoda C5; Jetour X70 / T2,F4J16-1021030 (1.6T/4J16 timing chain kit),kit,17.93,11.21,10,2026-12-02
+Chery group,SV-CH-15,A/C condenser + radiator cooling fan,Tiggo 2; Tiggo 4 Pro; Tiggo 7 Pro,J60-8105010,piece,78.44,25.47,10,2026-12-02
+Chery group,SV-CH-15,A/C condenser + radiator cooling fan,Tiggo 2; Tiggo 4 Pro; Tiggo 7 Pro,J42-8105010BA,piece,94.74,29.55,10,2026-12-02
+Chery group,SV-CH-15,A/C condenser + radiator cooling fan,Tiggo 2; Tiggo 4 Pro; Tiggo 7 Pro,J42-1308010,piece,94.74,30.56,10,2026-12-02
+MG (SAIC),SV-MG-01,Front brake pads,MG ZS (ZS11); MG5; ZS EV,10343249 (MG ZS front pads),axle set,,14.27,10,2026-12-02
+MG (SAIC),SV-MG-01,Front brake pads,MG ZS (ZS11); MG5; ZS EV,10088104 (ZS / Roewe 350 front pads),axle set,,14.27,10,2026-12-02
+MG (SAIC),SV-MG-01,Front brake pads,MG ZS (ZS11); MG5; ZS EV,"10598868 (MG5 only, D768)",axle set,,13.25,10,2026-12-02
+MG (SAIC),SV-MG-02,Rear brake pads,MG ZS (ZS11); MG5; MG HS,10347032,axle set,,11.21,10,2026-12-02
+MG (SAIC),SV-MG-03,Front brake discs (vented),MG ZS (ZS11); MG5; MG HS,10266048,set4,,77.42,10,2026-12-02
+MG (SAIC),SV-MG-04,Oil filter,MG ZS (ZS11); MG5; MG HS,10073599,piece,,1.63,10,2026-12-02
+MG (SAIC),SV-MG-04,Oil filter,MG ZS (ZS11); MG5; MG HS,LPW100180,piece,,1.63,10,2026-12-02
+MG (SAIC),SV-MG-04,Oil filter,MG ZS (ZS11); MG5; MG HS,10276597,piece,,1.63,10,2026-12-02
+MG (SAIC),SV-MG-04,Oil filter,MG ZS (ZS11); MG5; MG HS,10604737,piece,,1.63,10,2026-12-02
+MG (SAIC),SV-MG-05,Air filter,MG ZS (ZS11); MG5; MG HS,10334315,piece,,3.06,10,2026-12-02
+MG (SAIC),SV-MG-06,Cabin filter (A/C),MG ZS (ZS11); MG5; MG HS,10365455,piece,,3.06,10,2026-12-02
+MG (SAIC),SV-MG-06,Cabin filter (A/C),MG ZS (ZS11); MG5; MG HS,10365251 (ZS 19 ZST/ZX),piece,,3.06,10,2026-12-02
+MG (SAIC),SV-MG-07,Fuel filter,MG ZS (ZS11); MG5; MG HS,10137854,piece,,3.06,10,2026-12-02
+MG (SAIC),SV-MG-08,Spark plugs,MG ZS (ZS11); MG5; MG HS,10099079 (1.5L),set4,,6.52,10,2026-12-02
+MG (SAIC),SV-MG-08,Spark plugs,MG ZS (ZS11); MG5; MG HS,10427930 (1.0T/1.5T),set4,,16.30,10,2026-12-02
+MG (SAIC),SV-MG-09,Ignition coil,MG ZS (ZS11); MG5; MG HS,10239858 (1.5L),set4,,40.75,10,2026-12-02
+MG (SAIC),SV-MG-09,Ignition coil,MG ZS (ZS11); MG5; MG HS,10236893 (15E4E 1.0T),set4,,40.75,10,2026-12-02
+MG (SAIC),SV-MG-10,Front shock absorber (L/R),MG ZS (ZS11); MG5,10242405,piece,,25.47,10,2026-12-02
+MG (SAIC),SV-MG-10,Front shock absorber (L/R),MG ZS (ZS11); MG5,10242085,piece,,25.47,10,2026-12-02
+MG (SAIC),SV-MG-11,"Lower control arm, ball joint, stabilizer link",MG ZS (ZS11); MG5; MG HS,10803555,piece,,15.28,10,2026-12-02
+MG (SAIC),SV-MG-11,"Lower control arm, ball joint, stabilizer link",MG ZS (ZS11); MG5; MG HS,11048895,piece,,15.28,10,2026-12-02
+MG (SAIC),SV-MG-12,Front wheel hub bearing,MG ZS (ZS11); MG5; MG HS,30004452 (front wheel bearing),piece,,10.19,10,2026-12-02
+MG (SAIC),SV-MG-12,Front wheel hub bearing,MG ZS (ZS11); MG5; MG HS,10226250 (front hub assembly),piece,,12.23,10,2026-12-02
+MG (SAIC),SV-MG-13,Water pump + thermostat,MG ZS (ZS11); MG5; MG HS,10245065 (water pump),piece,,13.25,10,2026-12-02
+MG (SAIC),SV-MG-13,Water pump + thermostat,MG ZS (ZS11); MG5; MG HS,10008730 (thermostat),piece,,14.27,10,2026-12-02
+MG (SAIC),SV-MG-14,Timing kit (belt or chain),MG ZS (ZS11); MG5; MG HS,10109226,kit,,13.25,10,2026-12-02
+MG (SAIC),SV-MG-14,Timing kit (belt or chain),MG ZS (ZS11); MG5; MG HS,10177077 (15S4C timing chain kit),kit,,30.56,10,2026-12-02
+MG (SAIC),SV-MG-15,A/C condenser + radiator cooling fan,MG ZS (ZS11); MG5; MG HS,10245766 (condenser),piece,,31.58,10,2026-12-02
+MG (SAIC),SV-MG-15,A/C condenser + radiator cooling fan,MG ZS (ZS11); MG5; MG HS,10251200 (cooling fan assembly),piece,,31.58,10,2026-12-02
+Haval / GWM,SV-HV-01,Front brake pads,Jolion; H6; Poer,3501123XGW02A,axle set,15.28,9.17,10,2026-12-02
+Haval / GWM,SV-HV-01,Front brake pads,Jolion; H6; Poer,3501115XGW02A (4WD),axle set,,10.19,10,2026-12-02
+Haval / GWM,SV-HV-01,Front brake pads,Jolion; H6; Poer,3501119XPW01A (Poer),axle set,17.32,9.99,10,2026-12-02
+Haval / GWM,SV-HV-02,Rear brake pads,Jolion; H6; Poer,3502126XGW02A,axle set,16.10,8.15,10,2026-12-02
+Haval / GWM,SV-HV-02,Rear brake pads,Jolion; H6; Poer,3502139XPW01A (Poer),axle set,14.27,8.15,10,2026-12-02
+Haval / GWM,SV-HV-03,Front brake discs (vented),Jolion; H6 3rd gen; Poer,3501112AGW01A (H6 3rd gen),pair,57.05,,10,2026-12-02
+Haval / GWM,SV-HV-03,Front brake discs (vented),Jolion; H6 3rd gen; Poer,3501107XGW02A (Jolion),pair,55.01,,10,2026-12-02
+Haval / GWM,SV-HV-04,Oil filter,Jolion; H6 3rd gen; Poer,1017100-EG01,piece,2.65,1.63,10,2026-12-02
+Haval / GWM,SV-HV-05,Air filter,Jolion; H6 3rd gen; Poer,1109110XKZ16A,piece,4.08,2.04,10,2026-12-02
+Haval / GWM,SV-HV-05,Air filter,Jolion; H6 3rd gen; Poer,1109104XGW02A,piece,4.49,2.04,10,2026-12-02
+Haval / GWM,SV-HV-06,Cabin filter (A/C),Jolion; H6 3rd gen; Poer,8104400XKY28A,piece,3.47,2.04,10,2026-12-02
+Haval / GWM,SV-HV-07,Fuel filter,Jolion; H6 3rd gen; Poer,1117100-V08 (1.5T),piece,3.47,2.04,10,2026-12-02
+Haval / GWM,SV-HV-07,Fuel filter,Jolion; H6 3rd gen; Poer,1117100XKW09A (2.0T 4C20),piece,4.28,2.25,10,2026-12-02
+Haval / GWM,SV-HV-08,Spark plugs,Jolion; H6 3rd gen; Poer,3707100XEG01B,set4,14.67,9.78,10,2026-12-02
+Haval / GWM,SV-HV-09,Ignition coil,Jolion; H6 3rd gen; Poer,3705100XEG01B,piece,12.23,6.12,10,2026-12-02
+Haval / GWM,SV-HV-10,Front shock absorber (L/R),Jolion; H6 3rd gen; Poer,2905100XKZ93A (left),piece,,44.83,10,2026-12-02
+Haval / GWM,SV-HV-10,Front shock absorber (L/R),Jolion; H6 3rd gen; Poer,2905200XKZ93A (right),piece,,44.83,10,2026-12-02
+Haval / GWM,SV-HV-10,Front shock absorber (L/R),Jolion; H6 3rd gen; Poer,"2905601XGW01A (H6 3rd gen, front right)",piece,,49.92,10,2026-12-02
+Haval / GWM,SV-HV-11,"Lower control arm, ball joint, stabilizer link",Jolion; H6 3rd gen,2904100XGW02A,piece,,27.51,10,2026-12-02
+Haval / GWM,SV-HV-11,"Lower control arm, ball joint, stabilizer link",Jolion; H6 3rd gen,2904103XGW01A,piece,,44.83,10,2026-12-02
+Haval / GWM,SV-HV-11,"Lower control arm, ball joint, stabilizer link",Jolion; H6 3rd gen,2906126XGW02A,piece,,4.08,10,2026-12-02
+Haval / GWM,SV-HV-11,"Lower control arm, ball joint, stabilizer link",Jolion; H6 3rd gen,3401102XGW02A,piece,,7.14,10,2026-12-02
+Haval / GWM,SV-HV-12,Front wheel hub bearing,Jolion; H6,3103100XGW02A,piece,,22.42,10,2026-12-02
+Haval / GWM,SV-HV-12,Front wheel hub bearing,Jolion; H6,3104100XGW02A,piece,,24.45,10,2026-12-02
+Haval / GWM,SV-HV-13,Water pump + thermostat,Jolion; H6 3rd gen,"1307100AEG01B (1.5T water pump, Jolion / H6)",piece,,21.40,10,2026-12-02
+Haval / GWM,SV-HV-13,Water pump + thermostat,Jolion; H6 3rd gen,"1307400XEN01 (2.0T 4N20 water pump, H6S / Dargo)",piece,,91.68,10,2026-12-02
+Haval / GWM,SV-HV-14,Timing kit (belt or chain),Jolion; H6 3rd gen; Poer,1021300XEB03 (GW4B15 timing chain kit),kit,,51.96,10,2026-12-02
+Haval / GWM,SV-HV-15,A/C condenser + radiator cooling fan,Jolion,8105100XGW01A,piece,,37.70,10,2026-12-02
+Haval / GWM,SV-HV-15,A/C condenser + radiator cooling fan,Jolion,1308100XGW02A,piece,,40.75,10,2026-12-02
+Haval / GWM,SV-HV-15,A/C condenser + radiator cooling fan,Jolion,1301101XGW02A (radiator),piece,,40.75,10,2026-12-02
+Changan,SV-CA-01,Front brake pads,CS35 Plus; CS35; Alsvin; CS75 Plus,S1010620300,axle set,,8.15,10,2026-12-02
+Changan,SV-CA-01,Front brake pads,CS35 Plus; CS35; Alsvin; CS75 Plus,S1010620301,axle set,,,10,2026-12-02
+Changan,SV-CA-01,Front brake pads,CS35 Plus; CS35; Alsvin; CS75 Plus,3501180-BS01,axle set,,8.15,10,2026-12-02
+Changan,SV-CA-01,Front brake pads,CS35 Plus; CS35; Alsvin; CS75 Plus,3501180-CN01,axle set,,10.19,10,2026-12-02
+Changan,SV-CA-02,Rear brake pads,CS35 Plus; CS75 Plus; Alsvin,3502180-BQ02 (CS35 Plus),axle set,,6.52,10,2026-12-02
+Changan,SV-CA-03,Front brake discs (vented),CS35 Plus; CS75 Plus; Alsvin,3501101-W03,pair,,14.67,10,2026-12-02
+Changan,SV-CA-03,Front brake discs (vented),CS35 Plus; CS75 Plus; Alsvin,S101062-1202,pair,,14.27,10,2026-12-02
+Changan,SV-CA-04,Oil filter,CS35 Plus; CS75 Plus; Alsvin,1012010-B01 (1.6L),piece,1.74,1.02,10,2026-12-02
+Changan,SV-CA-04,Oil filter,CS35 Plus; CS75 Plus; Alsvin,1012010-MK01 / H15002-1010 (1.4T/1.5T),piece,1.74,1.02,10,2026-12-02
+Changan,SV-CA-05,Air filter,CS35 Plus; CS75 Plus; Alsvin,1109190-BQ03 (CS35 Plus 1.4T),piece,,1.53,10,2026-12-02
+Changan,SV-CA-05,Air filter,CS35 Plus; CS75 Plus; Alsvin,1109013-W01 (CS35 1.6L),piece,,1.43,10,2026-12-02
+Changan,SV-CA-06,Cabin filter (A/C),CS35 Plus; CS75 Plus; Alsvin,8119030-BQ01 (CS35 Plus),piece,,1.84,10,2026-12-02
+Changan,SV-CA-06,Cabin filter (A/C),CS35 Plus; CS75 Plus; Alsvin,8100103-W01 (CS35),piece,,1.02,10,2026-12-02
+Changan,SV-CA-07,Fuel filter,CS35 Plus; CS75 Plus; Alsvin,1117010-W01 (CS35),piece,,0.92,10,2026-12-02
+Changan,SV-CA-07,Fuel filter,CS35 Plus; CS75 Plus; Alsvin,S101124-0700,piece,1.63,,10,2026-12-02
+Changan,SV-CA-08,Spark plugs,CS35 Plus; CS75 Plus; Alsvin,3707010-NE01 (1.4T),piece,5.10,,10,2026-12-02
+Changan,SV-CA-08,Spark plugs,CS35 Plus; CS75 Plus; Alsvin,3707010-B05 (1.6L),piece,,1.74,10,2026-12-02
+Changan,SV-CA-09,Ignition coil,CS35 Plus; CS75 Plus; Alsvin,3705010-NE01 (1.4T),piece,,8.56,10,2026-12-02
+Changan,SV-CA-09,Ignition coil,CS35 Plus; CS75 Plus; Alsvin,3705010-C1 (1.6L),piece,,9.78,10,2026-12-02
+Changan,SV-CA-10,Front shock absorber (L/R),CS35 Plus; CS75 Plus; Alsvin,2905010-001 (CS35 front shock),piece,,35.66,10,2026-12-02
+Changan,SV-CA-12,Front wheel hub bearing,CS35 Plus; CS75 Plus; Alsvin,3501190-BQ01 (front hub assembly),piece,11.82,,10,2026-12-02
+Changan,SV-CA-12,Front wheel hub bearing,CS35 Plus; CS75 Plus; Alsvin,15007077 (front hub unit),piece,,,10,2026-12-02
+Changan,SV-CA-13,Water pump + thermostat,CS35 Plus; CS75 Plus; Alsvin,1307010-A02,piece,24.45,,10,2026-12-02
+Changan,SV-CA-13,Water pump + thermostat,CS35 Plus; CS75 Plus; Alsvin,1307010-B02AA,piece,,11.21,10,2026-12-02
+Changan,SV-CA-15,A/C condenser + radiator cooling fan,CS35 Plus; CS75 Plus; Alsvin,8105100-W01 (condenser),piece,,30.56,10,2026-12-02
+Changan,SV-CA-15,A/C condenser + radiator cooling fan,CS35 Plus; CS75 Plus; Alsvin,S101126-1803,piece,,28.12,10,2026-12-02
+Changan,SV-CA-15,A/C condenser + radiator cooling fan,CS35 Plus; CS75 Plus; Alsvin,1308010-BQ01 (cooling fan),piece,,27.51,10,2026-12-02
